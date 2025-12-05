@@ -1,0 +1,664 @@
+body{
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    top: 0;
+}
+
+header{
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    background-color:saddlebrown;
+    position: fixed;
+    width: 100vw;
+    z-index: 1000;
+}
+
+header img{
+    width: 8vw;
+    margin-top: -30px;
+    margin-left: 50px;
+    padding: 5px;
+    pointer-events: none;
+}
+
+header nav{
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    margin-right: 50px;
+    font-size: x-large;
+   
+}
+
+header nav a{
+    text-decoration: none;
+    color: white;
+    transition: transform 0.3s ease;
+}
+
+header nav a:hover{
+    border-bottom: 2px solid white;
+    transition: 0.1s;
+}
+
+main{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: rgb(255, 235, 212);
+    margin-top: 120px;
+}
+
+main h1 {
+    background: #f6d7b0;
+    padding: 15px 30px;
+    border-radius: 15px;
+    color: #5a2b0c;
+    font-size: 36px;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+#corpo_do_site{
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    border-radius: 20px;
+    width: 90vw;
+    padding: 30px;
+    margin-top: 100px;
+    margin-bottom: 200px;
+}
+
+#corpo_do_site article div{
+    display: flex;
+    gap: 70px;
+}
+
+#corpo_do_site article div img{
+    width: auto;
+    height: 25vw;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    pointer-events: none;
+    transition: brightness 0.3s ease;
+}
+
+#corpo_do_site article div img:hover{
+    filter: brightness(50%);
+}
+
+#corpo_do_site article div p{
+    text-align: justify;
+    font-size: x-large;
+    width: 50%;
+    margin-top: 10px;
+}
+
+#corpo_do_site article p{
+    font-size: 20px;
+}
+
+#titulo_produtos{
+    margin-top: 200px;
+}
+
+#produtos{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;   
+    margin-bottom: 200px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+#produtos a{
+    text-decoration: none;
+    color: black;
+    text-align: center;
+}
+
+.box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color:aliceblue;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.box:hover{
+    transform: scale(1.03);
+}
+
+.box img{
+    width: auto;
+    height: 285px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    pointer-events: none;
+}
+
+.box h2{
+    text-align: center;
+    margin-top: 10px;
+}
+
+#formulario a{
+    display: inline-block;
+    background: #7c3f1b;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: x-large;
+    border-radius: 10px;
+    padding: 10px 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease;
+}
+
+#formulario a:hover{
+    transform: scale(1.03);
+    background: #5e2d12;
+}
+
+footer{
+    width: 100%;
+    color: white;
+    background-color: saddlebrown;
+    text-align: center;
+    font-weight: bold;
+    opacity: 0.9;
+}
+
+
+
+/* FORMULÁRIO */
+
+
+
+
+form {
+    font-size: 18px;
+    color: #5a2b0c;
+}
+
+#dados_usuario {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+#dados_usuario p {
+    width: 30%;
+}
+
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 8px;
+    border: 1px solid #c8a888;
+    background: #ffffff;
+    margin-top: 5px;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #8B4513;
+    box-shadow: 0 0 5px rgba(139, 69, 19, 0.4);
+}
+
+#dados_pedido {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+input[type="submit"] {
+    padding: 12px 25px;
+    font-size: 20px;
+    background: #8B4513;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+    background: #6d3610;
+}
+
+textarea {
+    resize: none;
+}
+
+
+/*Produtos*/
+.box_produtos{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color:aliceblue;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.box_produtos:hover{
+    transform: scale(1.03);
+}
+
+.box_produtos img{
+    width: 100%;
+    height: 14vw;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    pointer-events: none;
+}
+
+.box_produtos h2{
+    text-align: center;
+    margin-top: 10px;
+}
+
+.box_produtos p{
+    max-width: 300px;
+    text-align: justify;
+}
+
+
+
+/*RESPONSIVIDADE*/
+
+
+@media (max-width: 480px){
+    main{
+        margin-top: 10vw;
+    }
+
+    main h1{
+        font-size: 4vw;
+    }
+
+    header{
+        height: auto;
+        gap: 20px;
+    }
+
+    header img{
+        margin-left: 5px;
+        margin-top: 0;
+        width: auto;
+        height: 20vw;
+    }
+
+    header nav{
+        gap: 50px;
+        font-size: 3vw;
+    }
+
+    #corpo_do_site{
+        flex-direction: column;
+        padding-inline: 10px;
+    }
+
+    #corpo_do_site article div img{
+        width: auto;
+        height: 60vw;
+    }
+
+    #corpo_do_site article div{
+        flex-direction: column;
+    }
+
+    #corpo_do_site article div p{
+        font-size: 15px;
+        width: 100%;
+    }
+
+    .box img{
+        width: 50vw;
+        height: 37vw;
+    }
+
+    .box h2{
+        font-size: 3vw;
+    }
+
+    /*Produtos*/
+    .box_produtos img{
+       height: 34vw;
+    }
+
+    .box_produtos h2{
+        max-width: 30vw;
+    }
+
+    .box_produtos p{
+        max-width: 30vw;
+    }
+
+    /* formulário */
+
+    
+    #dados_usuario{
+        flex-direction: column;
+        
+    }
+
+    input[type="text"],textarea{
+        width: 80vw;
+    }
+
+    option{
+        font-size: 2.5vw;
+    }
+
+    select, input[type="date"]{
+        width: 30vw;
+    }
+}
+
+@media (min-width:481px) and (max-width: 768px){
+
+    main{
+        margin-top: 10vw;
+    }
+
+    main h1{
+        font-size: 4vw;
+    }
+
+    header{
+        height: auto;
+        gap: 20px;
+    }
+
+    header img{
+        margin-left: 5px;
+        margin-top: 0;
+        width: auto;
+        height: 20vw;
+    }
+
+    header nav{
+        gap: 50px;
+        font-size: 3vw;
+    }
+
+    #corpo_do_site{
+        flex-direction: column;
+        padding-inline: 10px;
+    }
+
+    #corpo_do_site article div img{
+        width: auto;
+        height: 60vw;
+    }
+
+    #corpo_do_site article div{
+        flex-direction: column;
+    }
+
+    #corpo_do_site article div p{
+        font-size: 17px;
+        width: 100%;
+    }
+
+    .box img{
+        width: 50vw;
+        height: 37vw;
+    }
+
+    .box h2{
+        font-size: 3vw;
+    }
+
+    /*Produtos*/
+    .box_produtos img{
+       height: 34vw;
+    }
+
+    .box_produtos h2{
+        max-width: 30vw;
+    }
+
+    .box_produtos p{
+        max-width: 30vw;
+    }
+
+    /* formulário */
+
+    
+    #dados_usuario{
+        flex-direction: column;
+        
+    }
+
+    input[type="text"],textarea{
+        width: 80vw;
+    }
+
+    option{
+        font-size: 2.5vw;
+    }
+
+    select, input[type="date"]{
+        width: 30vw;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px){
+    main{
+        margin-top: 13vw;
+    }
+
+    main h1{
+        font-size: 3vw;
+    }
+
+    header{
+        height: 14vw;
+        gap: 20px;
+    }
+
+    header img{
+        margin-left: 5px;
+        margin-top: -20px;
+        width: auto;
+        height: 15vw;
+    }
+
+    header nav{
+        gap: 50px;
+        font-size: 2vw;
+    }
+
+    #corpo_do_site{
+        flex-direction: column;
+        padding-inline: 10px;
+    }
+
+    #corpo_do_site article div img{
+        height: 30vw;
+    }
+
+    #corpo_do_site article div p{
+        font-size: 20px;
+        width: 100%;
+    }
+
+    .box img{
+        height: 20vw;
+    }
+
+    .box h2{
+        font-size: 3vw;
+    }
+
+    /*Produtos*/
+
+    .box_produtos img{
+       height: 25vw;
+    }
+
+    /* formulário */
+
+    
+    #dados_usuario{
+        flex-direction: column;
+        
+    }
+
+    input[type="text"],textarea{
+        width: 80vw;
+    }
+
+    option{
+        font-size: 2.5vw;
+    }
+
+    select, input[type="date"]{
+        width: 30vw;
+    }
+}
+
+@media (min-width: 1025px) and (max-width: 1280px){
+    main{
+        margin-top: 13vw;
+    }
+
+    main h1{
+        font-size: 3vw;
+    }
+
+    header{
+        height: 14vw;
+        gap: 20px;
+    }
+
+    header img{
+        margin-left: 5px;
+        margin-top: -20px;
+        width: auto;
+        height: 15vw;
+    }
+
+    header nav{
+        gap: 50px;
+        font-size: 2vw;
+    }
+
+    #corpo_do_site{
+        flex-direction: column;
+        padding-inline: 10px;
+    }
+
+    #corpo_do_site article div img{
+        height: 30vw;
+    }
+
+    #corpo_do_site article div p{
+        font-size: 24px;
+        width: 100%;
+    }
+
+    .box img{
+        height: 17vw;
+    }
+
+    .box h2{
+        font-size: 2vw;
+    }
+
+    /*Produtos*/
+    .box_produtos img{
+       height: 23vw;
+    }
+
+
+    /* formulário */
+
+    textarea{
+        width: 80vw;
+    }
+
+    input[type="text"]{
+        width: 25vw;
+    }
+}
+
+@media (min-width: 1280px) and (max-width: 1440px){
+    main{
+        margin-top: 10vw;
+    }
+
+    main h1{
+        font-size: 3vw;
+    }
+
+    header{
+        height: auto;
+        gap: 20px;
+    }
+
+    header img{
+        margin-left: 5px;
+        margin-top: -20px;
+        width: auto;
+        height: 11vw;
+    }
+
+    header nav{
+        gap: 50px;
+        font-size: 2vw;
+    }
+
+    #corpo_do_site{
+        flex-direction: column;
+        padding-inline: 10px;
+    }
+
+    #corpo_do_site article div img{
+        height: 30vw;
+    }
+
+    #corpo_do_site article div p{
+        font-size: 24px;
+        width: 100%;
+    }
+
+    .box img{
+        height: 17vw;
+    }
+
+    .box h2{
+        font-size: 2vw;
+    }
+
+    /*Produtos*/
+    .box_produtos img{
+       height: 23vw;
+    }
+
+
+    /* formulário */
+
+    textarea{
+        width: 80vw;
+    }
+
+    input[type="text"]{
+        width: 25vw;
+    }
+}
